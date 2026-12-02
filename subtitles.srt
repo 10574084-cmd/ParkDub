@@ -1,27 +1,27 @@
 1
-00:00:00,000 --> 00:00:02,500
-[Cantante principal]
+00:00:00,000 --> 00:00:02,533
+[Cantante principal — entrada]
 
 2
-00:00:02,500 --> 00:00:05,200
-[Stan y Kyle cantan a dúo]
+00:00:02,533 --> 00:00:05,200
+[Stan y Kyle — dúo]
 
 3
-00:00:05,200 --> 00:00:08,400
+00:00:05,200 --> 00:00:08,567
 [Cantante principal]
 
 4
-00:00:08,400 --> 00:00:11,500
-[Cartman]
+00:00:08,567 --> 00:00:11,533
+[Cartman — intervención]
 
 5
-00:00:11,500 --> 00:00:14,500
+00:00:11,533 --> 00:00:15,333
 [Cantante principal]
 
 6
-00:00:14,500 --> 00:00:19,000
-[Kenny: intervención vocal]
+00:00:15,333 --> 00:00:18,733
+[Kenny — intervención vocal]
 
 7
-00:00:19,000 --> 00:00:28,826
-[Cantante principal: cierre]
+00:00:18,733 --> 00:00:28,826
+[Cantante principal — cierre]
